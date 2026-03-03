@@ -6,7 +6,7 @@ import net.serenitybdd.core.pages.PageObject;
 import net.serenitybdd.core.pages.WebElementFacade;
 import org.openqa.selenium.WebDriver;
 
-@DefaultUrl("https://elenastepuro.github.io/test_env/index.html")
+@DefaultUrl("https://healenium.github.io/healenium-test-env/index.html")
 public class HealeniumTestPage extends PageObject {
 
     public HealeniumTestPage(WebDriver driver) {
